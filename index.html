@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="icon" href="favicon.ico">
+        <link rel="stylesheet" href="style.css">
+        <script type="module" src="main.js"></script>
+		<title>Ma collection de jolies couleurs</title>
+	</head>
+	<body>
+		<header>
+            <div class="title">
+            	<h1>Cueillette</h1>
+                <p>Collection de jolies couleurs</p>
+            </div>
+            <!--
+            <div class="toolbar" role="toolbar">
+                <button id="copy" class="btn">
+                    <i class="i-copy" aria-hidden="true"></i>
+                    <span class="tooltip">Copier le lien</span>
+                </button>
+                <button id="save" class="btn">
+                    <i class="i-save" aria-hidden="true"></i>
+                    <span class="tooltip">Sauvegarder</span>
+                </button>
+                <a id="exportToCoolors" class="btn" rel="noopener noreferrer" target="_blank">
+                    <i class="i-export" aria-hidden="true"></i>
+                    <span class="tooltip">Exporter vers Coolors</span>
+                </a>
+            </div> -->
+            <div id="alertZone"></div>         
+		</header>
+		<main>
+            <form class="form">
+                <div class="picker-box">
+                    <input id="colorPicker" type="color" data-role="picker">
+                </div>              
+                <input id="hexNamer" type="text" placeholder="Renseigner ici mon code hex" pattern="/^#[0-9A-F]{6}$/i" data-role="hex">
+                <button id="addColor"><span id="sample" data-role="sample"></span> Envoyer ma couleur</button>
+            </form>
+			<section class="card-container"></section>
+
+		</main>
+		<footer></footer>
+	</body>
+</html>
